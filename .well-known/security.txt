@@ -1,0 +1,5 @@
+# Сообщения об уязвимостях в Prichal. Остальные контакты — https://prichal.tech/contact
+Contact: mailto:security@prichal.tech
+Expires: 2027-10-01T00:00:00.000Z
+Preferred-Languages: ru, en
+Canonical: https://prichal.tech/.well-known/security.txt

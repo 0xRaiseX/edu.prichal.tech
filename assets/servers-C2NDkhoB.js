@@ -1,0 +1,1 @@
+import{b as s}from"./client-DV6D1F8b.js";const o={list:()=>s.get("/servers"),get:e=>s.get(`/servers/${e}`),create:e=>s.post("/servers",{name:e}),token:e=>s.post(`/servers/${e}/token`),install:(e,r)=>s.post(`/servers/${e}/install`,r),revoke:e=>s.post(`/servers/${e}/revoke`),backupStorage:(e,r)=>s.put(`/servers/${e}/backup-storage`,r)};export{o as s};

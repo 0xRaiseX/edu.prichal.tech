@@ -1,0 +1,1 @@
+import{r as a}from"./vendor-react-CHNRT0Lr.js";import{c as s}from"./index-Cb888f50.js";const e=s(r=>({trail:[],setTrail:t=>r({trail:t}),clear:()=>r({trail:[]})}));function i(r){const t=JSON.stringify(r);a.useEffect(()=>(e.getState().setTrail(r),()=>e.getState().clear()),[t])}export{i as a,e as u};

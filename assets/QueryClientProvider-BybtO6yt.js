@@ -1,0 +1,1 @@
+import{r as t,j as u}from"./vendor-react-CHNRT0Lr.js";var o=t.createContext(void 0),s=e=>{const r=t.useContext(o);if(!r)throw new Error("No QueryClient set, use QueryClientProvider to set one");return r},i=({client:e,children:r})=>(t.useEffect(()=>(e.mount(),()=>{e.unmount()}),[e]),u.jsx(o.Provider,{value:e,children:r}));export{i as Q,s as u};

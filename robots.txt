@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /projects
+Disallow: /history
+Disallow: /billing
+Disallow: /settings
+Disallow: /servers
+Disallow: /admin
+Disallow: /invite
+Disallow: /auth/
+Disallow: /github/
+Disallow: /ai-hints
+
+Sitemap: https://prichal.tech/sitemap.xml

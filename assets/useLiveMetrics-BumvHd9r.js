@@ -1,0 +1,1 @@
+import{u as s}from"./useQuery-Dre0JXc1.js";const a=2e4;function n(e,r,t=!0){return s({queryKey:e,queryFn:r,enabled:t,refetchInterval:a,refetchIntervalInBackground:!1,staleTime:1e4,retry:!1})}export{a as L,n as u};

@@ -1,0 +1,1 @@
+import{j as d}from"./vendor-react-CHNRT0Lr.js";import{c as t}from"./cn-C8nBGPD0.js";function i({className:r,hover:o=!1,children:e,...s}){return d.jsx("div",{className:t("rounded-md border border-border bg-surface-1 p-4",o&&"transition-colors duration-150 hover:border-border-strong",r),...s,children:e})}export{i as C};

@@ -1,0 +1,1 @@
+import{b as e}from"./client-DV6D1F8b.js";const n={get:t=>e.get(`/deployments/${t}`),listByProject:t=>e.get(`/projects/${t}/deployments`),listRecent:(t=20)=>e.get(`/deployments/recent?limit=${t}`),getHints:t=>e.get(`/deployments/${t}/hints`),getRecentHints:(t=10)=>e.get(`/deployments/recent/hints?limit=${t}`),aiStatus:()=>e.get("/deployments/ai/status")};export{n as d};
